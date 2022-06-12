@@ -3,7 +3,7 @@ Api aplikacija zamišljena u vidu nekakavog bloga za Mercedesova vozila, na koje
 
 ### **Funkcionalnosti**
 Aplikacija ima CRUD funkcionalnost, zaštitu endpointa od ne autorizovanog korišćenja, dostupne funkcionalonsti podeljene su po rolama korisnika.
-Autorizacija putem JWT Tokena, validacija unesenih podataka putem FluentValidationa.
+Autorizacija putem **JWT Tokena**, validacija unesenih podataka putem **FluentValidationa**.
 Obrada grešaka i vraćanje odgovarajućih statusnih kodova, kao i logovanje aktivnosti.
 Mogućnost uploada slike produkta.
 
