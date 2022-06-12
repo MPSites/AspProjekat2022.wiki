@@ -6,11 +6,15 @@ Aplikacija ima CRUD funkcionalnost, zaštitu endpointa od ne autorizovanog kori�
 Autorizacija putem JWT Tokena, validacija unesenih podataka putem FluentValidationa.
 Obrada grešaka i vraćanje odgovarajućih statusnih kodova, kao i logovanje aktivnosti.
 Mogućnost uploada slike produkta.
+
 Ulogovani korisnik (korisnik role) može vršiti:
+
 -	Like (produkta, komentara)
 -	Komentarisanje
 -	Update profila
+
 Ulogovanik korisnik (admin role) može vršiti:
+
 -	Sve kao i regularni korisnik
 -	Kreiranje novih produkta (adding content)
 -	Update produkata
