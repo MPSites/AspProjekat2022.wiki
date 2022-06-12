@@ -27,6 +27,7 @@ Moguća je pretraga:
 -	Dohvatanje proizvoljni broj najaktuelnijih “Top” komentara vezanih npr. za specifičan produkt ili produkata
 
 Aktivnosti se beleže u konzoli
+
 Kada korisnik lajkuje prosleđuje product ili kometar id, ista stvar kod komentarisanja, dislajk kao delete funkcionalnost.
 
 ### **Napomena:**
