@@ -33,5 +33,4 @@ Kada korisnik lajkuje prosleđuje product ili kometar id, ista stvar kod komenta
 ### **Napomena:**
 Podaci za bazu se generišu pomoću fakera pokretanjem data seeder-a (sem rola, premission, tipova vozila, i po jednog admin i korisničkog naloga koji je ručno dodan kao način provere funkcionalnosti admin naloga) – ali svakako šaljem i jedu SQL Skriptu.
 
-Sintaksa se razlikuje od one radjene od ove godine, projekat je rađen u **Visual Studio 2019** i **MS SQL Server 2014**
-zbog ograničenja resursa i OS-a na privatnom računaru, korišćeni su delovi projekta iz prošlih godina (projekti koje sam radio) i njihova modifikacija pa je korišćen **.NET Core 3** nadam se da to nije problem :)
+Sintaksa se razlikuje od one radjene od ove godine, projekat je rađen u **Visual Studio 2019**, korišćeni su delovi projekta iz prošlih godina (projekti koje sam radio) i njihova modifikacija nadam se da to nije problem :)
