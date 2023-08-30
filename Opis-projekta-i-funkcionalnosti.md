@@ -35,14 +35,12 @@ Podaci za bazu se generišu pomoću fakera pokretanjem data seeder-a (sem rola, 
 
 Admin: 
 
-admin@mercedes.com
+- admin@mercedes.com
+- admin12345
 
-admin12345
-/--- ---/
 Korisnik:
 
-korisnik@mercedes.com
-
-korisnik12345
+- korisnik@mercedes.com
+- korisnik12345
 
 Sintaksa se razlikuje od one radjene od ove godine, projekat je rađen u **Visual Studio 2019**, korišćeni su delovi projekta iz prošlih godina (projekti koje sam radio) i njihova modifikacija nadam se da to nije problem :)
