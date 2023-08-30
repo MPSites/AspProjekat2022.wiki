@@ -34,10 +34,12 @@ Kada korisnik lajkuje prosleđuje product ili kometar id, ista stvar kod komenta
 Podaci za bazu se generišu pomoću fakera pokretanjem data seeder-a (sem rola, premission, tipova vozila, i po jednog admin i korisničkog naloga koji je ručno dodan kao način provere funkcionalnosti admin naloga) – ali svakako šaljem i jedu SQL Skriptu.
 
 Admin: 
+
 admin@mercedes.com
 admin12345
 
 Korisnik:
+
 korisnik@mercedes.com
 korisnik12345
 
